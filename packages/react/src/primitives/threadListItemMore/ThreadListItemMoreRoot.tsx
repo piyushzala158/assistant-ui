@@ -64,7 +64,9 @@ export const ThreadListItemMorePrimitiveRoot: FC<
   });
 
   return (
-    <ThreadListItemMoreSharedFocusGroupContext.Provider value={sharedFocusGroup}>
+    <ThreadListItemMoreSharedFocusGroupContext.Provider
+      value={sharedFocusGroup}
+    >
       <ThreadListItemMoreSetOpenContext.Provider value={setOpen}>
         <DropdownMenuPrimitive.Root
           {...scope}

@@ -139,7 +139,7 @@ function ThreadListItem() {
 function ThreadListItemMore() {
   return (
     <ThreadListItemMorePrimitive.Root sharedFocusGroup>
-      <ThreadListItemMorePrimitive.Trigger className="text-muted-foreground hover:bg-accent focus-visible:ring-ring/50 group-hover:opacity-100 group-has-focus-visible:opacity-100 group-data-active:opacity-100 data-[state=open]:bg-accent absolute end-1.5 top-1/2 flex size-7 -translate-y-1/2 items-center justify-center rounded-md opacity-0 outline-none transition-opacity focus-visible:opacity-100 focus-visible:ring-2 data-[state=open]:opacity-100">
+      <ThreadListItemMorePrimitive.Trigger className="text-muted-foreground hover:bg-accent focus-visible:ring-ring/50 data-[state=open]:bg-accent absolute end-1.5 top-1/2 flex size-7 -translate-y-1/2 items-center justify-center rounded-md opacity-0 transition-opacity outline-none group-hover:opacity-100 group-has-focus-visible:opacity-100 group-data-active:opacity-100 focus-visible:opacity-100 focus-visible:ring-2 data-[state=open]:opacity-100">
         <MoreHorizontalIcon className="size-4" />
         <span className="sr-only">More options</span>
       </ThreadListItemMorePrimitive.Trigger>
